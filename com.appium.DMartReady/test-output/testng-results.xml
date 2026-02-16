@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-27T14:39:07 IST" name="Default suite" finished-at="2026-01-27T14:39:31 IST" duration-ms="23243">
+    <groups>
+    </groups>
+    <test started-at="2026-01-27T14:39:07 IST" name="Default test" finished-at="2026-01-27T14:39:31 IST" duration-ms="23243">
+      <class name="com.appium.DMartReady.AddProductToCartAndVerify">
+        <test-method is-config="true" signature="startServer()[pri:0, instance:com.appium.DMartReady.AddProductToCartAndVerify@7ce026d3]" started-at="2026-01-27T14:38:58 IST" name="startServer" finished-at="2026-01-27T14:39:07 IST" duration-ms="9163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startServer -->
+        <test-method is-config="true" signature="launchApp()[pri:0, instance:com.appium.DMartReady.AddProductToCartAndVerify@7ce026d3]" started-at="2026-01-27T14:39:07 IST" name="launchApp" finished-at="2026-01-27T14:39:31 IST" duration-ms="23062" status="FAIL">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Could not find a connected Android device in 20000ms 
+Host info: host: 'DESKTOP-4648L5U', ip: '192.168.137.155'
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=in.dmart.splash.SplashActivity, appium:appPackage=in.dmart, appium:automationName=uiautomator2, appium:deviceName=vivo 1901, platformName=ANDROID, appium:udid=8X4D7HVC55GAMVB6}], desiredCapabilities=Capabilities {appActivity: in.dmart.splash.SplashActivity, appPackage: in.dmart, automationName: uiautomator2, deviceName: vivo 1901, platformName: ANDROID, udid: 8X4D7HVC55GAMVB6}}]
+Capabilities {appActivity: in.dmart.splash.SplashActivity, appPackage: in.dmart, automationName: uiautomator2, deviceName: vivo 1901, platformName: ANDROID, udid: 8X4D7HVC55GAMVB6}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Could not find a connected Android device in 20000ms 
+Host info: host: 'DESKTOP-4648L5U', ip: '192.168.137.155'
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=in.dmart.splash.SplashActivity, appium:appPackage=in.dmart, appium:automationName=uiautomator2, appium:deviceName=vivo 1901, platformName=ANDROID, appium:udid=8X4D7HVC55GAMVB6}], desiredCapabilities=Capabilities {appActivity: in.dmart.splash.SplashActivity, appPackage: in.dmart, automationName: uiautomator2, deviceName: vivo 1901, platformName: ANDROID, udid: 8X4D7HVC55GAMVB6}}]
+Capabilities {appActivity: in.dmart.splash.SplashActivity, appPackage: in.dmart, automationName: uiautomator2, deviceName: vivo 1901, platformName: ANDROID, udid: 8X4D7HVC55GAMVB6}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:140)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:133)
+at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:102)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:182)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:250)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:274)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:163)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:89)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:101)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:113)
+at com.dmartready.utilities.BaseClass.launchApp(BaseClass.java:77)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApp -->
+        <test-method is-config="true" signature="login()[pri:0, instance:com.appium.DMartReady.AddProductToCartAndVerify@7ce026d3]" started-at="2026-01-27T14:39:31 IST" name="login" finished-at="2026-01-27T14:39:31 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="addProductTocartAndVerify()[pri:0, instance:com.appium.DMartReady.AddProductToCartAndVerify@7ce026d3]" started-at="2026-01-27T14:39:31 IST" name="addProductTocartAndVerify" finished-at="2026-01-27T14:39:31 IST" duration-ms="0" status="SKIP">
+          <exception class="org.openqa.selenium.SessionNotCreatedException">
+            <message>
+              <![CDATA[Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Could not find a connected Android device in 20000ms 
+Host info: host: 'DESKTOP-4648L5U', ip: '192.168.137.155'
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=in.dmart.splash.SplashActivity, appium:appPackage=in.dmart, appium:automationName=uiautomator2, appium:deviceName=vivo 1901, platformName=ANDROID, appium:udid=8X4D7HVC55GAMVB6}], desiredCapabilities=Capabilities {appActivity: in.dmart.splash.SplashActivity, appPackage: in.dmart, automationName: uiautomator2, deviceName: vivo 1901, platformName: ANDROID, udid: 8X4D7HVC55GAMVB6}}]
+Capabilities {appActivity: in.dmart.splash.SplashActivity, appPackage: in.dmart, automationName: uiautomator2, deviceName: vivo 1901, platformName: ANDROID, udid: 8X4D7HVC55GAMVB6}]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.SessionNotCreatedException: Could not start a new session. Response code 500. Message: An unknown server-side error occurred while processing the command. Original error: Could not find a connected Android device in 20000ms 
+Host info: host: 'DESKTOP-4648L5U', ip: '192.168.137.155'
+Build info: version: '4.13.0', revision: 'ba948ece5b*'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.3'
+Driver info: io.appium.java_client.android.AndroidDriver
+Command: [null, newSession {capabilities=[{appium:appActivity=in.dmart.splash.SplashActivity, appium:appPackage=in.dmart, appium:automationName=uiautomator2, appium:deviceName=vivo 1901, platformName=ANDROID, appium:udid=8X4D7HVC55GAMVB6}], desiredCapabilities=Capabilities {appActivity: in.dmart.splash.SplashActivity, appPackage: in.dmart, automationName: uiautomator2, deviceName: vivo 1901, platformName: ANDROID, udid: 8X4D7HVC55GAMVB6}}]
+Capabilities {appActivity: in.dmart.splash.SplashActivity, appPackage: in.dmart, automationName: uiautomator2, deviceName: vivo 1901, platformName: ANDROID, udid: 8X4D7HVC55GAMVB6}
+at org.openqa.selenium.remote.ProtocolHandshake.createSession(ProtocolHandshake.java:140)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:133)
+at io.appium.java_client.remote.AppiumProtocolHandshake.createSession(AppiumProtocolHandshake.java:102)
+at io.appium.java_client.remote.AppiumCommandExecutor.createSession(AppiumCommandExecutor.java:182)
+at io.appium.java_client.remote.AppiumCommandExecutor.execute(AppiumCommandExecutor.java:250)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:602)
+at io.appium.java_client.AppiumDriver.startSession(AppiumDriver.java:274)
+at org.openqa.selenium.remote.RemoteWebDriver.<init>(RemoteWebDriver.java:163)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:89)
+at io.appium.java_client.AppiumDriver.<init>(AppiumDriver.java:101)
+at io.appium.java_client.android.AndroidDriver.<init>(AndroidDriver.java:113)
+at com.dmartready.utilities.BaseClass.launchApp(BaseClass.java:77)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:69)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:390)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:325)
+at org.testng.internal.invokers.TestMethodWorker.invokeBeforeClassMethods(TestMethodWorker.java:180)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:122)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:848)
+at org.testng.TestRunner.run(TestRunner.java:621)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:443)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:437)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:397)
+at org.testng.SuiteRunner.run(SuiteRunner.java:336)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1280)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1200)
+at org.testng.TestNG.runSuites(TestNG.java:1114)
+at org.testng.TestNG.run(TestNG.java:1082)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.SessionNotCreatedException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductTocartAndVerify -->
+        <test-method is-config="true" signature="logout()[pri:0, instance:com.appium.DMartReady.AddProductToCartAndVerify@7ce026d3]" started-at="2026-01-27T14:39:31 IST" name="logout" finished-at="2026-01-27T14:39:31 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logout -->
+        <test-method is-config="true" signature="closeApp()[pri:0, instance:com.appium.DMartReady.AddProductToCartAndVerify@7ce026d3]" started-at="2026-01-27T14:39:31 IST" name="closeApp" finished-at="2026-01-27T14:39:31 IST" duration-ms="0" status="SKIP">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeApp -->
+        <test-method is-config="true" signature="stopTheServer()[pri:0, instance:com.appium.DMartReady.AddProductToCartAndVerify@7ce026d3]" started-at="2026-01-27T14:39:31 IST" name="stopTheServer" finished-at="2026-01-27T14:39:31 IST" duration-ms="58" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- stopTheServer -->
+      </class> <!-- com.appium.DMartReady.AddProductToCartAndVerify -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
